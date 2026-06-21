@@ -1,0 +1,35 @@
+PRIYA SHARMA
+Software Engineer | Hyderabad, India
+priya.sharma@email.com | +91-9123456780
+
+SUMMARY
+Software Engineer with 2 years of experience in full-stack web development.
+Recently transitioning into data-focused roles with self-taught Python and
+machine learning skills.
+
+SKILLS
+JavaScript, React, Node.js, HTML, CSS, MongoDB, Express.js, Git, Python,
+Pandas, Machine Learning (beginner), SQL, Communication, Teamwork
+
+EXPERIENCE
+Software Engineer, WebCraft Solutions (2023 - Present)
+- Developed responsive web applications using React and Node.js.
+- Built REST APIs using Express.js and MongoDB.
+- Collaborated with designers to implement UI/UX using Figma specifications.
+- Used Git for version control and participated in Agile sprint planning.
+
+Junior Developer, CodeNest (2022 - 2023)
+- Maintained front-end code using JavaScript, HTML, and CSS.
+- Fixed bugs and implemented new features based on customer feedback.
+
+EDUCATION
+B.E. in Information Technology, Osmania University (2018 - 2022)
+
+PROJECTS
+- Personal Expense Tracker: Built using React and Node.js with MongoDB backend.
+- Movie Recommendation System: Learning project using Python, Pandas, and
+  basic Scikit-learn for collaborative filtering.
+
+CERTIFICATIONS
+- Introduction to Machine Learning (Coursera)
+- Python for Data Science (Udemy)

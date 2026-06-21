@@ -1,0 +1,4 @@
+rank,candidate,final_score,skill_match_pct,text_similarity_pct,total_matched_skills,total_required_skills,verdict
+1,Rahul Verma,68.48,84.0,45.21,21,25,Strong Match
+2,Priya Sharma,25.68,32.0,16.2,8,25,Weak Match
+3,Ananya Kapoor,6.86,8.0,5.15,2,25,Poor Match

@@ -1,0 +1,40 @@
+RAHUL VERMA
+Data Scientist | Bengaluru, India
+rahul.verma@email.com | +91-9876543210
+
+SUMMARY
+Data Scientist with 3+ years of experience building machine learning models
+for e-commerce and fintech applications. Skilled in Python, SQL, and deep
+learning frameworks. Passionate about turning data into business value.
+
+SKILLS
+Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, Machine Learning,
+Deep Learning, Natural Language Processing, Feature Engineering, Statistics,
+Tableau, Power BI, AWS, Docker, Git, Agile, Communication, Problem Solving
+
+EXPERIENCE
+Data Scientist, FinEdge Analytics (2022 - Present)
+- Built and deployed machine learning models using Scikit-learn and TensorFlow
+  to predict customer churn, improving retention by 12%.
+- Performed feature engineering and data preprocessing on large transactional
+  datasets using Pandas and NumPy.
+- Used Natural Language Processing techniques to analyze customer support
+  tickets and automatically categorize issues.
+- Built dashboards in Tableau and Power BI to communicate findings to
+  non-technical stakeholders.
+- Deployed models to production using Docker and AWS.
+- Collaborated with cross-functional teams in an Agile/Scrum environment.
+
+Data Analyst, RetailNext (2021 - 2022)
+- Conducted statistical analysis on sales data using Python and SQL.
+- Built predictive models for demand forecasting.
+- Presented findings to senior leadership with clear, actionable recommendations.
+
+EDUCATION
+B.Tech in Computer Science, VIT Vellore (2017 - 2021)
+
+PROJECTS
+- Customer Churn Prediction System: End-to-end ML pipeline using Python,
+  Scikit-learn, and AWS.
+- Sentiment Analysis Tool: NLP-based tool using NLTK and spaCy for analyzing
+  product reviews.
